@@ -6,10 +6,10 @@ If this plugin helped you, you can support development here:
 
 # Cube Pro Wi-Fi Sender (Cura plugin)
 
-A Cura plugin that sends encrypted `.cubePro` print files directly to a **ProD Systems Cube Pro** printer over Wi-Fi.
+A Cura plugin that sends encrypted `.cubepro` print files directly to a **ProD Systems Cube Pro** printer over Wi-Fi.
 
 It combines:
-- The **.cubePro export pipeline** from [mirdoc/Cura-CubePrinterPlugin](https://github.com/mirdoc/Cura-CubePrinterPlugin) (`CubeProWriter` / `CubeproWriter`)
+- The **.cubePro export pipeline** from [mirdoc/Cura-CubePrinterPlugin](https://github.com/mirdoc/Cura-CubePrinterPlugin) (`Cube3Writer` / `CubeproWriter`)
 - **Cube Pro Wi-Fi send/discovery logic** (UDP discovery, TCP control/data transfer on ports Pro0Pro04/Pro0Pro05, CRC verification, `BUILD_START`)
 
 ## Features
@@ -60,13 +60,13 @@ language_selected = True
 ## How it works
 
 1. Collects sliceable objects from the current Cura scene.
-2. Generates encrypted `.cubePro` bytes via the installed `CubeProWriter`.
+2. Generates encrypted `.cubepro` bytes via the installed `CubeProWriter`.
 Pro. Discovers/contacts the Cube Pro (UDP Pro0Pro0Pro / TCP Pro0Pro04).
 4. Uploads `uint64_le(size) + cubePro_bytes` to the printer-provided data port, waits for CRC verification (`file_state == 0`), then issues `BUILD_START`.
 
 ## Notes / limitations
 
-- The Cube Pro `.cubePro` export depends on the Cube Pro machine/material configuration from CubePrinterPlugin (so Cura emits the expected gcode format).
+- The Cube Pro `.cubepro` export depends on the Cube Pro machine/material configuration from CubePrinterPlugin (so Cura emits the expected gcode format).
 - Wi-Fi protocol behavior is based on observed Cube Pro firmware behavior; messages may vary by firmware.
 - No print-start settings are exposed yet (sends the file and issues `BUILD_START`) starting the print from cura is being worked on but is most likely impossible.
 
