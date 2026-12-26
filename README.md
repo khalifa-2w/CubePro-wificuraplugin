@@ -31,8 +31,7 @@ It combines:
 ## Installation (Manual)
 
 1. Install **Cura-CubePrinterPlugin** first and restart Cura.
-2. Copy the plugin folder into your Cura plugins directory, e.g.:
-   - Windows: `%APPDATA%\cura\<version>\plugins\CubeProWifiSupport\`
+2. Install **CuraPro-WifiCuraPlugin***
 3. Restart Cura.
 
 > The plugin folder should contain `__init__.py`, `plugin.json`, and `CubeProWifiSender.py` (as in `files/plugins/CubeProWifiSupport/`).
