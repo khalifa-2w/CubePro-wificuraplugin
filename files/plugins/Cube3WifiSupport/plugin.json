@@ -1,8 +1,8 @@
 {
-  "name": "Cube 3 Wi-Fi Sender",
+  "name": "Cube Pro Wi-Fi Sender",
   "author": "Heejin + mirdoc/Cura-CubePrinterPlugin",
-  "version": "0.1.0",
-  "description": "Adds a Cube 3 Wi-Fi send action to Cura. Uses CubePrinterPlugin's Cube3 export pipeline and sends the resulting .cube3 over the printer's network protocol.",
+  "version": "1.0.0",
+  "description": "Adds a Cube Pro Wi-Fi send action to Cura. Uses CubePrinterPlugin's CubeproWriter pipeline and sends the resulting .cubepro over the printer's network protocol.",
   "api": 8,
   "supported_sdk_versions": [
     "8.0.0",
