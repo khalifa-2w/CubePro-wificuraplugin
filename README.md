@@ -4,6 +4,8 @@ If this plugin helped you, you can support development here:
 
 <a href='https://ko-fi.com/A2G82CVB7U' target='_blank'><img height='96' style='border:0px;height:96px;' src='https://storage.ko-fi.com/cdn/kofi2.png?v=6' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
 
+This hasnt been tested before and i dont know if it works i just extracted the firmware and observed how it receives files
+
 # Cube Pro Wi-Fi Sender (Cura plugin)
 
 A Cura plugin that sends encrypted `.cubepro` print files directly to a **ProD Systems Cube Pro** printer over Wi-Fi.
