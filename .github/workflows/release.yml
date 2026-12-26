@@ -17,7 +17,7 @@ jobs:
 
       - name: Package .curapackage
         run: |
-          zip -r Cube3WifiSender.curapackage package.json files/
+          zip -r CubeProWifiSender.curapackage package.json files/
 
       - name: Create GitHub Release and Upload Asset
         uses: softprops/action-gh-release@v2
